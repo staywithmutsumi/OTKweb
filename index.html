@@ -1490,14 +1490,14 @@ html.xmas-snow-paused .xmas-snow-layer { display: none !important; }
 
       <div class="p-5 sm:p-6 overflow-y-auto space-y-4">
         <div class="rounded-[16px] bg-popcyan/15 border-2 border-ink px-4 py-3 text-xs sm:text-sm font-bold text-ink">
-          点击下方「一键复制发给客服」，粘贴发给客服 QQ（<span class="font-display font-black text-poppink">2863472367</span>）并附带高清原图即可！
+          请将报价单和高清原图一起发给客服 QQ（<span class="font-display font-black text-poppink">2863472367</span>）。如果做了抠图，请再附上导出的透明 PNG。
         </div>
         <pre id="quoteSlipContent" class="rounded-[18px] bg-canvas border-2 border-ink p-4 text-xs sm:text-sm font-bold text-ink whitespace-pre-wrap break-words leading-relaxed select-all"></pre>
       </div>
 
       <div class="px-6 py-4 bg-canvas border-t-2 border-ink flex flex-wrap items-center justify-end gap-2.5">
         <button id="copyQuoteBtn" type="button" onclick="copyOrderSlip()" class="flex-1 sm:flex-none px-5 py-3 rounded-[16px] bg-poppink hover:bg-[#FF337D] text-white font-black text-sm border-2 border-ink shadow-[3px_3px_0_#1E2235] transition-all cursor-pointer">
-          一键复制发给客服
+          复制报价单
         </button>
         <button type="button" onclick="closeQuoteModal()" class="px-4 py-3 rounded-[16px] bg-white hover:bg-popyellow text-ink font-black text-sm border-2 border-ink shadow-[3px_3px_0_#1E2235] transition-colors cursor-pointer">
           关闭
@@ -2544,7 +2544,7 @@ const STOCK_ITEMS = [{"id":"exusiai","name":"能天使 · 士气章","category":
       state.lastQuoteSlip = slip;
       document.getElementById('quoteSlipContent').textContent = slip;
       const copyBtn = document.getElementById('copyQuoteBtn');
-      copyBtn.textContent = '一键复制发给客服';
+      copyBtn.textContent = '复制报价单';
       document.getElementById('quoteModal').classList.remove('hidden');
       document.body.classList.add('overflow-hidden');
     }
@@ -2559,7 +2559,7 @@ const STOCK_ITEMS = [{"id":"exusiai","name":"能天使 · 士气章","category":
       copyText(state.lastQuoteSlip, '已复制！快发给客服 QQ 2863472367 吧～', () => {
         btn.textContent = '已复制！';
         setTimeout(() => {
-          btn.textContent = '一键复制发给客服';
+          btn.textContent = '复制报价单';
         }, 2000);
       });
     }
